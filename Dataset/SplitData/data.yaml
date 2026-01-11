@@ -1,0 +1,7 @@
+path: D:/Main_PRO_IOT/Dataset/SplitData/dataoffine.yaml
+train: ../train/images
+val: ../val/images
+test: ../test/images
+
+nc: 2
+names: ['fake', 'real']

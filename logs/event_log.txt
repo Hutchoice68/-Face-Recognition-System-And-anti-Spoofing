@@ -1,0 +1,1236 @@
+2025-04-03 16:35:15 - Server error: HTTP 404
+2025-04-03 16:35:19 - Server error: HTTP 404
+2025-04-03 16:35:20 - Server error: HTTP 404
+2025-04-03 16:35:21 - Server error: HTTP 404
+2025-04-03 16:35:21 - Server error: HTTP 404
+2025-04-03 16:35:22 - Server error: HTTP 404
+2025-04-03 16:35:23 - Server error: HTTP 404
+2025-04-03 16:35:24 - Server error: HTTP 404
+2025-04-03 16:35:25 - Server error: HTTP 404
+2025-04-03 16:35:26 - Server error: HTTP 404
+2025-04-03 16:35:33 - Server error: HTTP 404
+2025-04-03 16:35:34 - Server error: HTTP 404
+2025-04-03 16:43:05 - Server error: HTTP 500
+2025-04-03 16:43:06 - Server error: HTTP 500
+2025-04-03 16:43:06 - Server error: HTTP 500
+2025-04-03 16:43:07 - Server error: HTTP 500
+2025-04-03 16:43:08 - Server error: HTTP 500
+2025-04-03 16:43:10 - Server error: HTTP 500
+2025-04-03 16:43:11 - Server error: HTTP 500
+2025-04-03 16:43:11 - Server error: HTTP 500
+2025-04-03 16:43:12 - Server error: HTTP 500
+2025-04-03 16:43:13 - Server error: HTTP 500
+2025-04-03 16:43:13 - Server error: HTTP 500
+2025-04-03 16:43:14 - Server error: HTTP 500
+2025-04-03 16:43:15 - Server error: HTTP 500
+2025-04-03 16:43:16 - Server error: HTTP 500
+2025-04-03 16:43:17 - Server error: HTTP 500
+2025-04-03 16:43:17 - Server error: HTTP 500
+2025-04-03 16:43:18 - Server error: HTTP 500
+2025-04-03 16:43:19 - Server error: HTTP 500
+2025-04-03 16:43:19 - Server error: HTTP 500
+2025-04-03 16:43:20 - Server error: HTTP 500
+2025-04-03 16:43:21 - Server error: HTTP 500
+2025-04-03 16:43:22 - Server error: HTTP 500
+2025-04-03 16:43:23 - Server error: HTTP 500
+2025-04-03 16:43:23 - Server error: HTTP 500
+2025-04-03 16:43:24 - Server error: HTTP 500
+2025-04-03 10:00:03 - No face detected in the last 3 seconds
+2025-04-03 10:00:04 - No face detected in the last 3 seconds
+2025-04-03 10:00:04 - No face detected in the last 3 seconds
+2025-04-03 10:00:04 - No face detected in the last 3 seconds
+2025-04-03 10:00:04 - No face detected in the last 3 seconds
+2025-04-03 10:00:04 - Fake face detected!
+2025-04-03 10:00:07 - Unknown face detected!
+2025-04-03 10:00:08 - No face detected in the last 3 seconds
+2025-04-03 10:00:08 - No face detected in the last 3 seconds
+2025-04-03 10:00:08 - No face detected in the last 3 seconds
+2025-04-03 10:00:08 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:09 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:10 - No face detected in the last 3 seconds
+2025-04-03 10:00:11 - No face detected in the last 3 seconds
+2025-04-03 10:00:11 - No face detected in the last 3 seconds
+2025-04-03 10:00:11 - No face detected in the last 3 seconds
+2025-04-03 10:00:11 - No face detected in the last 3 seconds
+2025-04-03 10:00:11 - No face detected in the last 3 seconds
+2025-04-03 10:00:11 - No face detected in the last 3 seconds
+2025-04-03 10:00:11 - No face detected in the last 3 seconds
+2025-04-03 10:00:12 - No face detected in the last 3 seconds
+2025-04-03 10:00:12 - No face detected in the last 3 seconds
+2025-04-03 10:00:12 - Unknown face detected!
+2025-04-03 10:00:12 - No face detected in the last 3 seconds
+2025-04-03 10:00:13 - No face detected in the last 3 seconds
+2025-04-03 10:00:13 - No face detected in the last 3 seconds
+2025-04-03 10:00:14 - No face detected in the last 3 seconds
+2025-04-03 10:00:14 - No face detected in the last 3 seconds
+2025-04-03 10:00:14 - No face detected in the last 3 seconds
+2025-04-03 10:00:14 - No face detected in the last 3 seconds
+2025-04-03 10:00:15 - No face detected in the last 3 seconds
+2025-04-03 10:00:15 - No face detected in the last 3 seconds
+2025-04-03 10:00:15 - No face detected in the last 3 seconds
+2025-04-03 10:00:15 - No face detected in the last 3 seconds
+2025-04-03 10:00:15 - No face detected in the last 3 seconds
+2025-04-03 10:00:15 - No face detected in the last 3 seconds
+2025-04-03 10:00:15 - No face detected in the last 3 seconds
+2025-04-03 10:00:16 - No face detected in the last 3 seconds
+2025-04-03 10:00:16 - No face detected in the last 3 seconds
+2025-04-03 10:00:16 - No face detected in the last 3 seconds
+2025-04-03 10:00:16 - No face detected in the last 3 seconds
+2025-04-03 10:00:16 - No face detected in the last 3 seconds
+2025-04-03 10:00:16 - No face detected in the last 3 seconds
+2025-04-03 10:00:16 - No face detected in the last 3 seconds
+2025-04-03 10:00:16 - No face detected in the last 3 seconds
+2025-04-03 10:00:16 - No face detected in the last 3 seconds
+2025-04-03 10:00:16 - No face detected in the last 3 seconds
+2025-04-03 10:00:16 - No face detected in the last 3 seconds
+2025-04-03 10:00:16 - No face detected in the last 3 seconds
+2025-04-03 10:00:17 - No face detected in the last 3 seconds
+2025-04-03 10:00:17 - No face detected in the last 3 seconds
+2025-04-03 10:00:18 - No face detected in the last 3 seconds
+2025-04-03 10:00:18 - No face detected in the last 3 seconds
+2025-04-03 10:00:19 - No face detected in the last 3 seconds
+2025-04-03 10:00:20 - No face detected in the last 3 seconds
+2025-04-03 10:00:20 - No face detected in the last 3 seconds
+2025-04-03 10:00:21 - No face detected in the last 3 seconds
+2025-04-03 10:00:21 - No face detected in the last 3 seconds
+2025-04-03 10:00:22 - No face detected in the last 3 seconds
+2025-04-03 10:00:22 - No face detected in the last 3 seconds
+2025-04-03 10:00:23 - No face detected in the last 3 seconds
+2025-04-03 10:00:24 - No face detected in the last 3 seconds
+2025-04-03 10:00:24 - No face detected in the last 3 seconds
+2025-04-03 10:00:25 - No face detected in the last 3 seconds
+2025-04-03 10:00:25 - Unknown face detected!
+2025-04-03 10:00:25 - No face detected in the last 3 seconds
+2025-04-03 10:00:26 - No face detected in the last 3 seconds
+2025-04-03 10:00:26 - No face detected in the last 3 seconds
+2025-04-03 10:00:26 - No face detected in the last 3 seconds
+2025-04-03 10:00:27 - No face detected in the last 3 seconds
+2025-04-03 10:00:27 - No face detected in the last 3 seconds
+2025-04-03 10:00:27 - No face detected in the last 3 seconds
+2025-04-03 10:00:27 - No face detected in the last 3 seconds
+2025-04-03 10:00:27 - No face detected in the last 3 seconds
+2025-04-03 10:00:27 - No face detected in the last 3 seconds
+2025-04-03 10:00:27 - No face detected in the last 3 seconds
+2025-04-03 10:00:27 - No face detected in the last 3 seconds
+2025-04-03 10:00:27 - No face detected in the last 3 seconds
+2025-04-03 10:00:28 - No face detected in the last 3 seconds
+2025-04-03 10:00:28 - No face detected in the last 3 seconds
+2025-04-03 10:00:28 - No face detected in the last 3 seconds
+2025-04-03 10:00:28 - No face detected in the last 3 seconds
+2025-04-03 10:00:28 - No face detected in the last 3 seconds
+2025-04-03 10:00:28 - No face detected in the last 3 seconds
+2025-04-03 10:00:28 - No face detected in the last 3 seconds
+2025-04-03 10:00:28 - No face detected in the last 3 seconds
+2025-04-03 10:00:28 - No face detected in the last 3 seconds
+2025-04-03 10:01:03 - Fake face detected!
+2025-04-03 10:01:05 - Fake face detected!
+2025-04-03 10:01:05 - Fake face detected!
+2025-04-03 10:01:05 - Fake face detected!
+2025-04-03 10:01:06 - Fake face detected!
+2025-04-03 10:01:06 - Fake face detected!
+2025-04-03 10:01:06 - Fake face detected!
+2025-04-03 10:01:10 - Fake face detected!
+2025-04-03 10:01:10 - Fake face detected!
+2025-04-03 10:01:11 - Fake face detected!
+2025-04-03 10:01:12 - Fake face detected!
+2025-04-03 10:01:12 - Fake face detected!
+2025-04-03 10:01:13 - Fake face detected!
+2025-04-03 10:01:13 - Fake face detected!
+2025-04-03 10:01:14 - Fake face detected!
+2025-04-03 10:01:15 - Fake face detected!
+2025-04-03 10:01:15 - Fake face detected!
+2025-04-03 10:01:15 - Fake face detected!
+2025-04-03 10:01:16 - Fake face detected!
+2025-04-03 10:01:16 - Fake face detected!
+2025-04-03 10:01:17 - Fake face detected!
+2025-04-03 10:01:17 - Fake face detected!
+2025-04-03 10:01:17 - Fake face detected!
+2025-04-03 10:01:17 - Fake face detected!
+2025-04-03 10:01:17 - Fake face detected!
+2025-04-03 10:01:18 - Fake face detected!
+2025-04-03 17:02:06 - Server error: HTTP 500
+2025-04-03 17:02:07 - Data sent to server: Fake
+2025-04-03 17:02:08 - Data sent to server: Fake
+2025-04-03 17:02:08 - Data sent to server: Fake
+2025-04-03 17:02:08 - Data sent to server: Fake
+2025-04-03 17:02:08 - Data sent to server: Fake
+2025-04-03 17:02:09 - Server error: HTTP 500
+2025-04-03 17:02:09 - Data sent to server: Fake
+2025-04-03 17:02:10 - Data sent to server: Fake
+2025-04-03 17:02:10 - Data sent to server: Fake
+2025-04-03 17:02:10 - Data sent to server: Fake
+2025-04-03 17:02:10 - Data sent to server: Fake
+2025-04-03 17:02:11 - Data sent to server: Fake
+2025-04-03 17:02:11 - Server error: HTTP 500
+2025-04-03 17:02:12 - Server error: HTTP 500
+2025-04-03 17:02:12 - Server error: HTTP 500
+2025-04-03 17:02:13 - Server error: HTTP 500
+2025-04-03 17:02:14 - Server error: HTTP 500
+2025-04-03 17:02:14 - Server error: HTTP 500
+2025-04-03 17:02:15 - Server error: HTTP 500
+2025-04-03 17:02:16 - Server error: HTTP 500
+2025-04-03 17:02:16 - Data sent to server: Fake
+2025-04-03 17:02:16 - Server error: HTTP 500
+2025-04-03 17:02:17 - Data sent to server: Fake
+2025-04-03 17:02:17 - Server error: HTTP 500
+2025-04-03 17:02:18 - Server error: HTTP 500
+2025-04-03 17:02:19 - Server error: HTTP 500
+2025-04-03 17:02:19 - Data sent to server: Fake
+2025-04-03 17:02:20 - Server error: HTTP 500
+2025-04-03 17:02:20 - Server error: HTTP 500
+2025-04-03 17:02:21 - Server error: HTTP 500
+2025-04-03 17:02:21 - Data sent to server: Fake
+2025-04-03 17:02:22 - Server error: HTTP 500
+2025-04-03 17:02:22 - Server error: HTTP 500
+2025-04-03 17:02:23 - Server error: HTTP 500
+2025-04-03 17:02:23 - Data sent to server: Fake
+2025-04-03 17:02:24 - Server error: HTTP 500
+2025-04-03 17:02:24 - Data sent to server: Fake
+2025-04-03 17:02:25 - Data sent to server: Fake
+2025-04-03 17:02:26 - Server error: HTTP 500
+2025-04-03 17:02:27 - Server error: HTTP 500
+2025-04-03 17:02:27 - Data sent to server: Fake
+2025-04-03 17:02:28 - Server error: HTTP 500
+2025-04-03 17:02:28 - Data sent to server: Fake
+2025-04-03 17:02:28 - Server error: HTTP 500
+2025-04-03 17:02:29 - Server error: HTTP 500
+2025-04-03 17:02:30 - Server error: HTTP 500
+2025-04-03 17:02:30 - Server error: HTTP 500
+2025-04-03 17:02:31 - Server error: HTTP 500
+2025-04-03 17:02:32 - Server error: HTTP 500
+2025-04-03 17:02:32 - Server error: HTTP 500
+2025-04-03 17:02:33 - Server error: HTTP 500
+2025-04-03 17:02:34 - Server error: HTTP 500
+2025-04-03 17:02:34 - Server error: HTTP 500
+2025-04-03 17:02:35 - Server error: HTTP 500
+2025-04-03 17:02:35 - Data sent to server: Fake
+2025-04-03 17:02:35 - Data sent to server: Fake
+2025-04-03 17:02:36 - Data sent to server: Fake
+2025-04-03 17:02:36 - Server error: HTTP 500
+2025-04-03 17:02:36 - Data sent to server: Fake
+2025-04-03 17:02:37 - Server error: HTTP 500
+2025-04-03 17:02:38 - Server error: HTTP 500
+2025-04-03 17:02:38 - Server error: HTTP 500
+2025-04-03 17:02:39 - Data sent to server: Fake
+2025-04-03 17:02:39 - Server error: HTTP 500
+2025-04-03 17:02:39 - Data sent to server: Fake
+2025-04-03 17:02:40 - Server error: HTTP 500
+2025-04-03 17:02:41 - Server error: HTTP 500
+2025-04-03 17:02:41 - Data sent to server: Fake
+2025-04-03 17:02:42 - Server error: HTTP 500
+2025-04-03 17:02:42 - Data sent to server: Fake
+2025-04-03 17:02:42 - Server error: HTTP 500
+2025-04-03 17:02:43 - Data sent to server: Fake
+2025-04-03 17:11:37 - Sent 65 intrusion reports to server
+2025-04-03 17:11:56 - Sent 1 intrusion reports to server
+2025-04-03 10:12:27 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:28 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:29 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:30 - No face detected in the last 3 seconds
+2025-04-03 10:12:31 - No face detected in the last 3 seconds
+2025-04-03 10:12:31 - No face detected in the last 3 seconds
+2025-04-03 10:12:31 - No face detected in the last 3 seconds
+2025-04-03 10:12:31 - No face detected in the last 3 seconds
+2025-04-03 10:12:31 - No face detected in the last 3 seconds
+2025-04-03 10:12:32 - No face detected in the last 3 seconds
+2025-04-03 10:12:32 - No face detected in the last 3 seconds
+2025-04-03 10:12:32 - No face detected in the last 3 seconds
+2025-04-03 10:12:32 - No face detected in the last 3 seconds
+2025-04-03 10:12:32 - No face detected in the last 3 seconds
+2025-04-03 10:12:32 - No face detected in the last 3 seconds
+2025-04-03 10:12:32 - No face detected in the last 3 seconds
+2025-04-03 10:12:35 - No face detected in the last 3 seconds
+2025-04-03 10:12:36 - No face detected in the last 3 seconds
+2025-04-03 10:12:36 - No face detected in the last 3 seconds
+2025-04-03 10:12:36 - No face detected in the last 3 seconds
+2025-04-03 10:12:36 - No face detected in the last 3 seconds
+2025-04-03 10:12:36 - No face detected in the last 3 seconds
+2025-04-03 10:12:36 - No face detected in the last 3 seconds
+2025-04-03 10:12:36 - No face detected in the last 3 seconds
+2025-04-03 10:12:36 - No face detected in the last 3 seconds
+2025-04-03 10:12:36 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:37 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:38 - No face detected in the last 3 seconds
+2025-04-03 10:12:39 - No face detected in the last 3 seconds
+2025-04-03 10:12:39 - No face detected in the last 3 seconds
+2025-04-03 10:12:39 - No face detected in the last 3 seconds
+2025-04-03 10:12:39 - No face detected in the last 3 seconds
+2025-04-03 10:12:40 - No face detected in the last 3 seconds
+2025-04-03 10:12:40 - No face detected in the last 3 seconds
+2025-04-03 10:12:40 - No face detected in the last 3 seconds
+2025-04-03 10:12:40 - No face detected in the last 3 seconds
+2025-04-03 10:12:40 - No face detected in the last 3 seconds
+2025-04-03 10:12:40 - No face detected in the last 3 seconds
+2025-04-03 10:12:40 - No face detected in the last 3 seconds
+2025-04-03 10:12:40 - No face detected in the last 3 seconds
+2025-04-03 10:12:40 - No face detected in the last 3 seconds
+2025-04-03 10:12:40 - No face detected in the last 3 seconds
+2025-04-03 10:12:40 - No face detected in the last 3 seconds
+2025-04-03 10:12:40 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:41 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:42 - No face detected in the last 3 seconds
+2025-04-03 10:12:43 - No face detected in the last 3 seconds
+2025-04-03 10:12:43 - No face detected in the last 3 seconds
+2025-04-03 10:12:43 - No face detected in the last 3 seconds
+2025-04-03 10:12:43 - No face detected in the last 3 seconds
+2025-04-03 10:12:43 - No face detected in the last 3 seconds
+2025-04-03 10:12:43 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:44 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:45 - No face detected in the last 3 seconds
+2025-04-03 10:12:46 - No face detected in the last 3 seconds
+2025-04-03 10:12:46 - No face detected in the last 3 seconds
+2025-04-03 10:12:46 - No face detected in the last 3 seconds
+2025-04-03 10:12:46 - No face detected in the last 3 seconds
+2025-04-03 10:12:46 - No face detected in the last 3 seconds
+2025-04-03 10:12:46 - No face detected in the last 3 seconds
+2025-04-03 10:12:46 - No face detected in the last 3 seconds
+2025-04-03 10:12:46 - No face detected in the last 3 seconds
+2025-04-03 10:12:47 - No face detected in the last 3 seconds
+2025-04-03 10:12:47 - No face detected in the last 3 seconds
+2025-04-03 10:12:47 - No face detected in the last 3 seconds
+2025-04-03 10:12:47 - No face detected in the last 3 seconds
+2025-04-03 10:12:47 - No face detected in the last 3 seconds
+2025-04-03 10:12:47 - No face detected in the last 3 seconds
+2025-04-03 10:12:47 - No face detected in the last 3 seconds
+2025-04-03 10:12:47 - No face detected in the last 3 seconds
+2025-04-03 10:12:47 - No face detected in the last 3 seconds
+2025-04-03 10:12:47 - No face detected in the last 3 seconds
+2025-04-03 10:12:47 - No face detected in the last 3 seconds
+2025-04-03 10:12:47 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:48 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:49 - No face detected in the last 3 seconds
+2025-04-03 10:12:50 - No face detected in the last 3 seconds
+2025-04-03 10:12:50 - No face detected in the last 3 seconds
+2025-04-03 10:12:50 - No face detected in the last 3 seconds
+2025-04-03 10:12:50 - No face detected in the last 3 seconds
+2025-04-03 10:12:50 - No face detected in the last 3 seconds
+2025-04-03 10:12:50 - No face detected in the last 3 seconds
+2025-04-03 10:12:50 - No face detected in the last 3 seconds
+2025-04-03 10:12:50 - No face detected in the last 3 seconds
+2025-04-03 10:12:50 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:51 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:52 - No face detected in the last 3 seconds
+2025-04-03 10:12:53 - No face detected in the last 3 seconds
+2025-04-03 10:12:53 - No face detected in the last 3 seconds
+2025-04-03 10:12:53 - No face detected in the last 3 seconds
+2025-04-03 10:12:53 - No face detected in the last 3 seconds
+2025-04-03 10:12:53 - No face detected in the last 3 seconds
+2025-04-03 10:12:53 - No face detected in the last 3 seconds
+2025-04-03 10:12:53 - No face detected in the last 3 seconds
+2025-04-03 10:12:53 - No face detected in the last 3 seconds
+2025-04-03 10:12:53 - No face detected in the last 3 seconds
+2025-04-03 10:12:53 - No face detected in the last 3 seconds
+2025-04-03 10:12:53 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:54 - No face detected in the last 3 seconds
+2025-04-03 10:12:55 - No face detected in the last 3 seconds
+2025-04-03 10:12:55 - No face detected in the last 3 seconds
+2025-04-03 10:12:55 - No face detected in the last 3 seconds
+2025-04-03 10:12:55 - No face detected in the last 3 seconds
+2025-04-03 10:12:55 - No face detected in the last 3 seconds
+2025-04-03 10:12:55 - No face detected in the last 3 seconds
+2025-04-03 10:12:55 - No face detected in the last 3 seconds
+2025-04-03 10:12:55 - No face detected in the last 3 seconds
+2025-04-03 10:12:55 - No face detected in the last 3 seconds
+2025-04-03 10:12:55 - No face detected in the last 3 seconds
+2025-04-03 10:12:55 - No face detected in the last 3 seconds
+2025-04-03 10:12:55 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:56 - No face detected in the last 3 seconds
+2025-04-03 10:12:57 - No face detected in the last 3 seconds
+2025-04-03 10:12:57 - No face detected in the last 3 seconds
+2025-04-03 10:12:57 - No face detected in the last 3 seconds
+2025-04-03 10:12:57 - No face detected in the last 3 seconds
+2025-04-03 10:12:57 - No face detected in the last 3 seconds
+2025-04-03 10:12:57 - No face detected in the last 3 seconds
+2025-04-03 10:12:57 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:58 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:12:59 - No face detected in the last 3 seconds
+2025-04-03 10:13:00 - No face detected in the last 3 seconds
+2025-04-03 10:13:00 - No face detected in the last 3 seconds
+2025-04-03 10:13:00 - No face detected in the last 3 seconds
+2025-04-03 10:13:00 - No face detected in the last 3 seconds
+2025-04-03 10:13:00 - No face detected in the last 3 seconds
+2025-04-03 10:13:00 - No face detected in the last 3 seconds
+2025-04-03 10:13:00 - No face detected in the last 3 seconds
+2025-04-03 10:13:00 - No face detected in the last 3 seconds
+2025-04-03 10:13:00 - No face detected in the last 3 seconds
+2025-04-03 10:13:00 - No face detected in the last 3 seconds
+2025-04-03 10:13:00 - No face detected in the last 3 seconds
+2025-04-03 10:13:00 - No face detected in the last 3 seconds
+2025-04-03 10:13:01 - No face detected in the last 3 seconds
+2025-04-03 10:13:01 - No face detected in the last 3 seconds
+2025-04-03 10:13:01 - No face detected in the last 3 seconds
+2025-04-03 10:13:01 - No face detected in the last 3 seconds
+2025-04-03 10:13:01 - No face detected in the last 3 seconds
+2025-04-03 10:13:01 - No face detected in the last 3 seconds
+2025-04-03 10:13:01 - No face detected in the last 3 seconds
+2025-04-03 10:13:01 - No face detected in the last 3 seconds
+2025-04-03 10:13:01 - No face detected in the last 3 seconds
+2025-04-03 10:13:01 - No face detected in the last 3 seconds
+2025-04-03 10:13:01 - No face detected in the last 3 seconds
+2025-04-03 10:13:02 - No face detected in the last 3 seconds
+2025-04-03 10:13:02 - No face detected in the last 3 seconds
+2025-04-03 10:13:02 - No face detected in the last 3 seconds
+2025-04-03 10:13:02 - No face detected in the last 3 seconds
+2025-04-03 10:13:02 - No face detected in the last 3 seconds
+2025-04-03 10:13:02 - No face detected in the last 3 seconds
+2025-04-03 10:13:02 - No face detected in the last 3 seconds
+2025-04-03 10:13:02 - No face detected in the last 3 seconds
+2025-04-03 10:13:02 - No face detected in the last 3 seconds
+2025-04-03 10:13:02 - No face detected in the last 3 seconds
+2025-04-03 10:13:02 - No face detected in the last 3 seconds
+2025-04-03 10:13:02 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:03 - No face detected in the last 3 seconds
+2025-04-03 10:13:04 - No face detected in the last 3 seconds
+2025-04-03 10:13:04 - No face detected in the last 3 seconds
+2025-04-03 10:13:04 - No face detected in the last 3 seconds
+2025-04-03 10:13:04 - No face detected in the last 3 seconds
+2025-04-03 10:13:04 - No face detected in the last 3 seconds
+2025-04-03 10:13:04 - No face detected in the last 3 seconds
+2025-04-03 10:13:04 - No face detected in the last 3 seconds
+2025-04-03 10:13:04 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:05 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:06 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:07 - No face detected in the last 3 seconds
+2025-04-03 10:13:08 - No face detected in the last 3 seconds
+2025-04-03 10:13:08 - No face detected in the last 3 seconds
+2025-04-03 10:13:08 - No face detected in the last 3 seconds
+2025-04-03 10:13:08 - No face detected in the last 3 seconds
+2025-04-03 10:13:08 - No face detected in the last 3 seconds
+2025-04-03 10:13:08 - No face detected in the last 3 seconds
+2025-04-03 10:13:08 - No face detected in the last 3 seconds
+2025-04-03 10:13:08 - No face detected in the last 3 seconds
+2025-04-03 10:13:08 - No face detected in the last 3 seconds
+2025-04-03 10:13:09 - No face detected in the last 3 seconds
+2025-04-03 10:13:09 - No face detected in the last 3 seconds
+2025-04-03 10:13:09 - No face detected in the last 3 seconds
+2025-04-03 10:13:09 - No face detected in the last 3 seconds
+2025-04-03 10:13:09 - No face detected in the last 3 seconds
+2025-04-03 10:13:09 - No face detected in the last 3 seconds
+2025-04-03 10:13:09 - No face detected in the last 3 seconds
+2025-04-03 10:13:09 - No face detected in the last 3 seconds
+2025-04-03 10:13:09 - No face detected in the last 3 seconds
+2025-04-03 10:13:09 - No face detected in the last 3 seconds
+2025-04-03 10:13:09 - No face detected in the last 3 seconds
+2025-04-03 10:13:09 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:10 - No face detected in the last 3 seconds
+2025-04-03 10:13:11 - No face detected in the last 3 seconds
+2025-04-03 10:13:11 - No face detected in the last 3 seconds
+2025-04-03 10:13:11 - No face detected in the last 3 seconds
+2025-04-03 10:13:11 - No face detected in the last 3 seconds
+2025-04-03 10:13:11 - No face detected in the last 3 seconds
+2025-04-03 10:13:11 - No face detected in the last 3 seconds
+2025-04-03 10:13:11 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:12 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:13 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:14 - No face detected in the last 3 seconds
+2025-04-03 10:13:15 - No face detected in the last 3 seconds
+2025-04-03 10:13:15 - No face detected in the last 3 seconds
+2025-04-03 10:13:15 - No face detected in the last 3 seconds
+2025-04-03 10:13:15 - No face detected in the last 3 seconds
+2025-04-03 10:13:15 - No face detected in the last 3 seconds
+2025-04-03 10:13:15 - No face detected in the last 3 seconds
+2025-04-03 10:13:15 - No face detected in the last 3 seconds
+2025-04-03 10:13:15 - No face detected in the last 3 seconds
+2025-04-03 10:13:15 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:16 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:17 - No face detected in the last 3 seconds
+2025-04-03 10:13:18 - No face detected in the last 3 seconds
+2025-04-03 10:13:18 - No face detected in the last 3 seconds
+2025-04-03 10:13:18 - No face detected in the last 3 seconds
+2025-04-03 10:13:18 - No face detected in the last 3 seconds
+2025-04-03 10:13:18 - No face detected in the last 3 seconds
+2025-04-03 10:13:18 - No face detected in the last 3 seconds
+2025-04-03 10:13:18 - No face detected in the last 3 seconds
+2025-04-03 10:13:18 - No face detected in the last 3 seconds
+2025-04-03 10:13:19 - No face detected in the last 3 seconds
+2025-04-03 10:13:19 - No face detected in the last 3 seconds
+2025-04-03 10:13:19 - No face detected in the last 3 seconds
+2025-04-03 10:13:19 - No face detected in the last 3 seconds
+2025-04-03 10:13:19 - No face detected in the last 3 seconds
+2025-04-03 10:13:19 - No face detected in the last 3 seconds
+2025-04-03 10:13:19 - No face detected in the last 3 seconds
+2025-04-03 10:13:19 - No face detected in the last 3 seconds
+2025-04-03 10:13:19 - No face detected in the last 3 seconds
+2025-04-03 10:13:19 - No face detected in the last 3 seconds
+2025-04-03 10:13:19 - No face detected in the last 3 seconds
+2025-04-03 10:13:19 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:20 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:21 - No face detected in the last 3 seconds
+2025-04-03 10:13:22 - No face detected in the last 3 seconds
+2025-04-03 10:13:22 - No face detected in the last 3 seconds
+2025-04-03 10:13:22 - No face detected in the last 3 seconds
+2025-04-03 10:13:22 - No face detected in the last 3 seconds
+2025-04-03 10:13:22 - No face detected in the last 3 seconds
+2025-04-03 10:13:22 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:23 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:24 - No face detected in the last 3 seconds
+2025-04-03 10:13:25 - No face detected in the last 3 seconds
+2025-04-03 10:13:25 - No face detected in the last 3 seconds
+2025-04-03 10:13:25 - No face detected in the last 3 seconds
+2025-04-03 10:13:25 - No face detected in the last 3 seconds
+2025-04-03 10:13:25 - No face detected in the last 3 seconds
+2025-04-03 10:13:25 - No face detected in the last 3 seconds
+2025-04-03 10:13:25 - No face detected in the last 3 seconds
+2025-04-03 10:13:25 - No face detected in the last 3 seconds
+2025-04-03 10:13:25 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:26 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:27 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:28 - No face detected in the last 3 seconds
+2025-04-03 10:13:29 - No face detected in the last 3 seconds
+2025-04-03 10:13:29 - No face detected in the last 3 seconds
+2025-04-03 10:13:29 - No face detected in the last 3 seconds
+2025-04-03 10:13:29 - No face detected in the last 3 seconds
+2025-04-03 10:13:29 - No face detected in the last 3 seconds
+2025-04-03 10:13:29 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:30 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:31 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:32 - No face detected in the last 3 seconds
+2025-04-03 10:13:33 - No face detected in the last 3 seconds
+2025-04-03 10:13:33 - No face detected in the last 3 seconds
+2025-04-03 10:13:33 - No face detected in the last 3 seconds
+2025-04-03 10:13:33 - No face detected in the last 3 seconds
+2025-04-03 10:13:33 - No face detected in the last 3 seconds
+2025-04-03 10:13:33 - No face detected in the last 3 seconds
+2025-04-03 10:13:33 - No face detected in the last 3 seconds
+2025-04-03 10:13:33 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:34 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:35 - No face detected in the last 3 seconds
+2025-04-03 10:13:36 - No face detected in the last 3 seconds
+2025-04-03 10:13:36 - No face detected in the last 3 seconds
+2025-04-03 10:13:36 - No face detected in the last 3 seconds
+2025-04-03 10:13:36 - No face detected in the last 3 seconds
+2025-04-03 10:13:36 - No face detected in the last 3 seconds
+2025-04-03 10:13:36 - No face detected in the last 3 seconds
+2025-04-03 10:13:36 - No face detected in the last 3 seconds
+2025-04-03 10:13:36 - No face detected in the last 3 seconds
+2025-04-03 10:13:37 - No face detected in the last 3 seconds
+2025-04-03 10:13:37 - No face detected in the last 3 seconds
+2025-04-03 10:13:37 - No face detected in the last 3 seconds
+2025-04-03 10:13:37 - No face detected in the last 3 seconds
+2025-04-03 10:13:37 - No face detected in the last 3 seconds
+2025-04-03 10:13:37 - No face detected in the last 3 seconds
+2025-04-03 10:13:37 - No face detected in the last 3 seconds
+2025-04-03 10:13:37 - No face detected in the last 3 seconds
+2025-04-03 10:13:37 - No face detected in the last 3 seconds
+2025-04-03 10:13:37 - No face detected in the last 3 seconds
+2025-04-03 10:13:37 - No face detected in the last 3 seconds
+2025-04-03 10:13:37 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:38 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:39 - No face detected in the last 3 seconds
+2025-04-03 10:13:40 - No face detected in the last 3 seconds
+2025-04-03 10:13:40 - No face detected in the last 3 seconds
+2025-04-03 10:13:40 - No face detected in the last 3 seconds
+2025-04-03 10:13:40 - No face detected in the last 3 seconds
+2025-04-03 10:13:40 - No face detected in the last 3 seconds
+2025-04-03 10:13:40 - No face detected in the last 3 seconds
+2025-04-03 10:13:40 - No face detected in the last 3 seconds
+2025-04-03 10:13:40 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:41 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:42 - No face detected in the last 3 seconds
+2025-04-03 10:13:43 - No face detected in the last 3 seconds
+2025-04-03 10:13:43 - No face detected in the last 3 seconds
+2025-04-03 10:13:43 - No face detected in the last 3 seconds
+2025-04-03 10:13:43 - No face detected in the last 3 seconds
+2025-04-03 10:13:43 - No face detected in the last 3 seconds
+2025-04-03 10:13:43 - No face detected in the last 3 seconds
+2025-04-03 10:13:43 - No face detected in the last 3 seconds
+2025-04-03 10:13:43 - No face detected in the last 3 seconds
+2025-04-03 10:13:43 - No face detected in the last 3 seconds
+2025-04-03 10:13:43 - No face detected in the last 3 seconds
+2025-04-03 17:24:17 - Sent 1/1 reports to server
+2025-04-03 17:25:14 - Sent 1/1 reports to server
+2025-04-03 17:26:27 - Sent 1/1 reports to server
+2025-04-03 17:29:08 - Sent 1/1 reports to server
+2025-04-03 17:37:41 - Server error for Hutch: HTTP 400
+2025-04-03 17:37:41 - Sent 1/2 reports to server (Intrusion: 1, Normal: 1)
+2025-04-03 17:37:51 - Server error for Hutch: HTTP 400
+2025-04-03 17:37:51 - Sent 0/1 reports to server (Intrusion: 0, Normal: 1)
+2025-04-03 17:40:18 - Server error for Hutch: HTTP 400
+2025-04-03 17:40:18 - Sent 0/1 reports to server (Intrusion: 0, Normal: 1)
+2025-04-03 17:40:28 - Server error for Hutch: HTTP 400
+2025-04-03 17:40:28 - Sent 0/1 reports to server (Intrusion: 0, Normal: 1)
+2025-04-03 17:40:39 - Server error for Hutch: HTTP 400
+2025-04-03 17:40:39 - Sent 0/1 reports to server (Intrusion: 0, Normal: 1)
+2025-04-03 17:40:49 - Server error for Hutch: HTTP 400
+2025-04-03 17:40:49 - Sent 0/1 reports to server (Intrusion: 0, Normal: 1)
+2025-04-03 17:40:53 - Sent 1/1 reports to server (Intrusion: 1, Normal: 0)
+2025-04-03 17:48:25 - Server error for Hutch: HTTP 400
+2025-04-03 17:48:25 - Sent 1/2 reports to server
+2025-04-03 17:49:29 - Server error for Hutch: HTTP 400
+2025-04-03 17:49:29 - Sent 0/1 reports to server
+2025-04-03 17:56:22 - Server error for Hutch: HTTP 400
+2025-04-03 17:56:22 - Sent 0/1 reports to server
+2025-04-03 17:56:30 - Sent 1/1 reports to server
+2025-04-03 18:09:24 - Reported Unknown as intrusion
+2025-04-03 18:09:24 - Server error for Hutch: HTTP 400
+2025-04-03 18:09:24 - Sent 1/2 reports to server
+2025-04-03 18:09:39 - Reported Unknown as intrusion
+2025-04-03 18:09:39 - Sent 1/1 reports to server
+2025-04-03 18:16:36 - Server error for Hutch: HTTP 400 - Connected to mysql database. <br>{"status":"error","message":"Missing field: image_path"}
+2025-04-03 18:16:36 - Successfully reported Unknown as intrusion
+2025-04-03 18:16:36 - Sent 1/2 reports to server
+2025-04-03 18:17:08 - Server error for Hutch: HTTP 400 - Connected to mysql database. <br>{"status":"error","message":"Missing field: image_path"}
+2025-04-03 18:17:08 - Sent 0/1 reports to server
+2025-04-03 18:17:39 - Server error for Hutch: HTTP 400 - Connected to mysql database. <br>{"status":"error","message":"Missing field: image_path"}
+2025-04-03 18:17:39 - Sent 0/1 reports to server
+2025-04-03 18:18:39 - Sent 1 intrusion reports to server
+2025-04-03 18:18:47 - Sent 2 intrusion reports to server
+2025-04-03 18:18:52 - Sent 6 intrusion reports to server
+2025-04-03 18:18:55 - Sent 5 intrusion reports to server
+2025-04-03 18:18:59 - Sent 2 intrusion reports to server
+2025-04-03 18:19:03 - Sent 2 intrusion reports to server
+2025-04-03 18:19:06 - Sent 1 intrusion reports to server
+2025-04-03 18:19:11 - Sent 5 intrusion reports to server
+2025-04-03 18:19:13 - Sent 2 intrusion reports to server
+2025-04-03 18:19:18 - Sent 5 intrusion reports to server
+2025-04-03 18:19:24 - Sent 1 intrusion reports to server
+2025-04-03 18:21:00 - Sent 1/1 reports to server
+2025-04-03 18:26:57 - Sent 1/1 reports to server
+2025-04-03 18:27:05 - Sent 1/1 reports to server
+2025-04-03 18:27:12 - Sent 1/1 reports to server
+2025-04-03 18:27:19 - Sent 1/1 reports to server
+2025-04-03 18:27:25 - Sent 1/1 reports to server
+2025-04-03 18:27:34 - Sent 1/1 reports to server
+2025-04-03 18:38:13 - Sent 1/1 reports to server
+2025-04-03 18:47:11 - Sent 1/1 reports to server
+2025-04-03 18:47:47 - Sent 1/1 reports to server
+2025-04-03 18:47:59 - Sent 1/1 reports to server
+2025-04-03 18:52:01 - Failed to send Discord notification. Status code: 204
+2025-04-03 18:52:01 - Sent 1/1 reports to server
+2025-04-03 18:52:15 - Failed to send Discord notification. Status code: 204
+2025-04-03 18:52:15 - Sent 1/1 reports to server
+2025-04-03 18:52:25 - Failed to send Discord notification. Status code: 204
+2025-04-03 18:52:25 - Sent 1/1 reports to server
+2025-04-03 18:52:46 - Failed to send Discord notification. Status code: 204
+2025-04-03 18:52:46 - Sent 1/1 reports to server
